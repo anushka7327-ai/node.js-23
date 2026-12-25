@@ -1,0 +1,12 @@
+Amortized Analysis (Simple)
+Most append() operations → O(1)
+When resizing → O(n)
+Overall → Amortized O(1)
+✔ Stack Complexity
+push → O(1)
+pop → O(1)
+peek → O(1)
+✔ Queue Complexity
+enqueue → O(1)
+dequeue → O(1)
+front → O(1)
